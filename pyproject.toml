@@ -1,0 +1,11 @@
+[project]
+name = "eap"
+version = "0.1.0"
+description = "Post-publication anomaly returns by long and short leg (Empirical Asset Pricing, Aarhus University, 2026)"
+readme = "README.md"
+requires-python = ">=3.13,<3.14"
+dependencies = [
+    "numpy",
+    "openpyxl>=3.1.5",
+    "pandas",
+]
